@@ -1,9 +1,11 @@
-### Table of Contents
-- [Running test app](#running-test-app)  
+**Table of Contents**
+- [Running the test app](#running-the-test-app)  
 - [JavaScript](#javascript)
 - [Model Definitions](#model-definitions)
 
-### Running test app
+---
+
+## Running the test app
 - `bundle install`
 - `cd spec/test_app`
 - `rails s`
@@ -11,7 +13,7 @@
 
 --
 
-### JavaScript
+## JavaScript
 
 This app uses `browserify` to bundle client-side JavaScript files.
 
