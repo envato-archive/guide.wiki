@@ -11,7 +11,7 @@
 - `rails s`
 - Open [http://localhost:3000/guide/structures/friendly/example](http://localhost:3000/guide/structures/friendly/example)
 
---
+---
 
 ## JavaScript
 
@@ -24,7 +24,7 @@ To start adding new JavaScript file to the project, simply add it to `javascript
 * `npm run build` to build production assets(this is what being used and publish to the gem)
 * `npm run lint` to fix javascript code styles
 
---
+---
 ## Model definitions
 Internal to Guide gem
 
