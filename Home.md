@@ -1,3 +1,3 @@
 Welcome to the Guide wiki!
 
-- [[Contributing|contributing]]
+- [[Developing|developing]]
