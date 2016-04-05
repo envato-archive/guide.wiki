@@ -1,3 +1,8 @@
+### Table of Contents
+- [Running test app](#running-test-app)  
+- [JavaScript](#javascript)
+- [Model Definitions](#model-definitions)
+
 ### Running test app
 - `bundle install`
 - `cd spec/test_app`
@@ -18,7 +23,8 @@ To start adding new JavaScript file to the project, simply add it to `javascript
 * `npm run lint` to fix javascript code styles
 
 --
-## Glossary
+## Model definitions
+Internal to Guide gem
 
 #### Bouncer
 > Responsible for access control of Guide content.
