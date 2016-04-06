@@ -1,10 +1,21 @@
 **Table of Contents**
+- [Local Gem development](#local-gem-development)  
 - [Running the test app](#running-the-test-app)  
 - [JavaScript](#javascript)
 - [Model Definitions](#model-definitions)
 
 ---
+## Local Gem development
+TODO: How to specify local gem in your project
 
+#### Specify source
+```Ruby
+gem 'guide', :git => "git://github.com/guide/guide.git", :ref => "4aded"
+gem 'guide', :git => "git://github.com/guide/guide.git", :branch => "1-0-stable"
+gem 'guide', :git => "git://github.com/guide/guide.git", :tag => "v1.0.0"
+```
+
+---
 ## Running the test app
 - `bundle install`
 - `cd spec/test_app`
