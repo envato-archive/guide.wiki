@@ -1,6 +1,7 @@
 **Table of Contents**
 - [Local Gem development](#local-gem-development)  
 - [Running the test app](#running-the-test-app)  
+- [Running a build](#running-the-test-app)  
 - [JavaScript](#javascript)
 - [Model Definitions](#model-definitions)
 
@@ -22,8 +23,12 @@ gem 'guide', :git => "git://github.com/guide/guide.git", :tag => "v1.0.0"
 - $ `rails s`
 - Open [http://localhost:3000/guide/structures/friendly/example](http://localhost:3000/guide/structures/friendly/example)
 
-#### Running a build on CI (Buildkite)
-This is currently a manual step. You will need to setup your machine to  
+---
+### Running a build on CI 
+
+Whilst in private development we are using Buildkite for our CI. When we open-source the project we are planning to change this to Travis CI.
+
+Running a build is currently a manual step and you will need to config this for the project.
 
 $ `git buildkite`
 
