@@ -17,10 +17,15 @@ gem 'guide', :git => "git://github.com/guide/guide.git", :tag => "v1.0.0"
 
 ---
 ## Running the test app
-- `bundle install`
-- `cd spec/test_app`
-- `rails s`
+- $ `bundle install`
+- $ `cd spec/test_app`
+- $ `rails s`
 - Open [http://localhost:3000/guide/structures/friendly/example](http://localhost:3000/guide/structures/friendly/example)
+
+#### Running a build on CI (Buildkite)
+This is currently a manual step. You will need to setup your machine to  
+
+$ `git buildkite`
 
 ---
 
