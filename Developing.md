@@ -23,7 +23,7 @@ gem 'guide', :git => "git://github.com/guide/guide.git", :tag => "v1.0.0"
 - $ `rails s`
 - Open [http://localhost:3000/guide/structures/friendly/example](http://localhost:3000/guide/structures/friendly/example)
 
-**Note:** Make sure your running at least Ruby 2.2.4
+**Note:** Make sure your running at least Ruby 2.1
 
 ---
 ### Running a build on CI 
