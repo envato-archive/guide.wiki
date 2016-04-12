@@ -1,20 +1,9 @@
 **Table of Contents**
-- [Local Gem development](#local-gem-development)  
 - [Running the test app](#running-the-test-app)  
 - [Running a build](#running-the-test-app)  
 - [JavaScript](#javascript)
+- [Local Gem development](#local-gem-development)  
 - [Model Definitions](#model-definitions)
-
----
-## Local Gem development
-TODO: How to specify local gem in your project
-
-#### Specify source
-```Ruby
-gem 'guide', :git => "git://github.com/guide/guide.git", :ref => "4aded"
-gem 'guide', :git => "git://github.com/guide/guide.git", :branch => "1-0-stable"
-gem 'guide', :git => "git://github.com/guide/guide.git", :tag => "v1.0.0"
-```
 
 ---
 ## Running the test app
@@ -46,6 +35,17 @@ To start adding new JavaScript file to the project, simply add it to `javascript
 * `npm run watch` to start live-reload watchify serer
 * `npm run build` to build production assets(this is what being used and publish to the gem)
 * `npm run lint` to fix javascript code styles
+
+---
+## Local Gem development
+TODO: How to specify local gem in your project
+
+#### Specify source
+```Ruby
+gem 'guide', :git => "git://github.com/guide/guide.git", :ref => "4aded"
+gem 'guide', :git => "git://github.com/guide/guide.git", :branch => "1-0-stable"
+gem 'guide', :git => "git://github.com/guide/guide.git", :tag => "v1.0.0"
+```
 
 ---
 ## Model definitions
