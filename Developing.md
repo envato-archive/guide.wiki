@@ -22,7 +22,7 @@ Whilst in private development we are using Buildkite for our CI. When we open-so
 Running a build is currently a manual step and you will need to config this for the project.
 
 $ `git buildkite`
-
+TODO: finish off instructions
 ---
 
 ## JavaScript
