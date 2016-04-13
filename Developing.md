@@ -12,7 +12,7 @@
 - $ `rails s`
 - Open [http://localhost:3000/guide/structures/friendly/example](http://localhost:3000/guide/structures/friendly/example)
 
-**Note:** Make sure your running at least Ruby 2.1
+**Note:** Make sure your running at least Ruby 2.1 (you can set version by running `rbenv shell 2.1.5` and re-re-running `bundle install`).
 
 ---
 ### Running a build on CI 
