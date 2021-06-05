@@ -15,15 +15,6 @@
 **Note:** Make sure your running at least Ruby 2.1 (you can set version by running `rbenv shell 2.1.5` and re-re-running `bundle install`).
 
 ---
-### Running a build on CI 
-
-Whilst in private development we are using Buildkite for our CI. When we open-source the project we are planning to change this to Travis CI.
-
-Running a build is currently a manual step and you will need to config this for the project.
-
-$ `git buildkite`
-TODO: finish off instructions
----
 
 ## JavaScript
 
